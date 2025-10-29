@@ -1,0 +1,24 @@
+# 환경 변수 및 설정 파일
+config.js
+
+# GitHub Pages 배포용 config.js는 GitHub Actions에서 자동 생성되므로
+# 로컬 개발용으로만 .gitignore에 포함
+
+# 로그 파일
+*.log
+npm-debug.log*
+
+# OS 파일
+.DS_Store
+Thumbs.db
+
+# 에디터 설정
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 노드 모듈 (선택사항)
+node_modules/
+
